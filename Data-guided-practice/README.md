@@ -1,5 +1,5 @@
 
-# 🧸 Toy Inventory Data Cleaning Workshop
+#  Toy Inventory Data Cleaning Workshop
 
 This folder contains files for your **Guided Practice** and **Application Challenge** in the Data Cleaning Workshop.
 
