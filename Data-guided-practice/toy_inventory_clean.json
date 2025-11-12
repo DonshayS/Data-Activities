@@ -1,0 +1,26 @@
+[
+  {
+    "id": 0,
+    "item_name": "Cake",
+    "category": "Food",
+    "points": 20,
+    "date_added": "2024-03-01",
+    "city": "New York"
+  },
+  {
+    "id": 1,
+    "item_name": "Toy",
+    "category": "Plaything",
+    "points": null,
+    "date_added": "2024-03-02",
+    "city": "München"
+  },
+  {
+    "id": 2,
+    "item_name": "Card",
+    "category": "Stationery",
+    "points": 30,
+    "date_added": "2024-03-03",
+    "city": "San Francisco"
+  }
+]
